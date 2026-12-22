@@ -1,0 +1,9 @@
+PASS 500 schedules, 18 non-repeating idles, 9 hit zones, sleep/wake, repeated taps, all motion states.
+PASS 20160 screen placement cases, 432 animated tip checks, 18 face tiles, edge checks at peak scale.
+PASS 72 interrupted motion transitions.
+60 Hz rig, default size. Max fingertip/head travel 15.21px (Jump frame 20), delta 4.78px (Jump frame 20). Dance max step 9.51px, hip span 30.12px, head travel Y 13.35px.
+PASS 12 bounces, 13 contact beats, max ball step at 100 Hz 13.12px at default size.
+PASS portrait menu, click-through, 322 portrait frames.
+layered window   330 x 510   608 frames / 10.811s   56.24 FPS
+PASS portrait menu, click-through, 324 portrait frames.
+layered window   557 x 860   612 frames / 10.803s   56.65 FPS

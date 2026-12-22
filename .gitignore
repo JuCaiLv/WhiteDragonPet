@@ -1,0 +1,36 @@
+# Preferences, backups, optional local encoder
+/settings.ini
+/backup/
+/tools/
+.env
+.env.*
+*.user
+.vs/
+Thumbs.db
+Desktop.ini
+
+# Build outputs
+*.exe
+*.zip
+*.pdb
+*.log
+bin/
+obj/
+
+# Only keep the previews linked from the project documentation.
+/preview/*
+!/preview/head-0.png
+!/preview/head-1.png
+!/preview/head-2.png
+!/preview/portrait-left.png
+!/preview/portrait-flip.png
+!/preview/moves.png
+!/preview/faces.png
+!/preview/v13/
+/preview/v13/*
+!/preview/v13/dance.mp4
+!/preview/v14/
+/preview/v14/*
+!/preview/v14/moves.mp4
+!/preview/v14/reaction.png
+!/preview/v14/test.txt
