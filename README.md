@@ -1,4 +1,14 @@
-# 霜璃 · Windows 独立桌宠 1.4
+﻿# 霜璃 · Windows 独立桌宠 1.4
+
+## 下载与运行
+
+**[下载 Windows 64 位便携版（ZIP，约 10.9 MB）](https://github.com/JuCaiLv/WhiteDragonPet/releases/latest/download/WhiteDragonPet-Win64.zip)** · [查看版本说明和校验值](https://github.com/JuCaiLv/WhiteDragonPet/releases/latest)
+
+适用于 Windows 10 或 11（64 位），需要 .NET Framework 4.8。解压到可写文件夹，双击 `WhiteDragonPet.exe` 即可运行。程序未签名，无需安装或登录。右键角色或托盘图标可调整动作、表情和显示设置。
+
+更新时请先退出霜璃，替换程序并保留原目录中的 `settings.ini`，以沿用偏好和好感度。
+
+## 动作与表情
 
 [篮球舞和嫌弃摆手 60 FPS 预览](preview/v14/moves.mp4) · [嫌弃脸特写](preview/v14/reaction.png)
 
@@ -22,7 +32,7 @@ src/Choreography.cs 处理重心变化、肩髋反向运动和二次运动。src
 
 src/Portrait.cs 包含特写渲染、显示时间和窗口定位。src/Checks.cs 检查 20,160 组位置与尺寸组合、432 组动态尖端定位，并检查全部 18 张脸在弹出动画最大尺寸下的边缘。
 
-从仓库下载源码后，按下方步骤编译，再运行 **WhiteDragonPet.exe**。便携版只需要该 EXE，素材均嵌入其中。详见 [操作说明](使用说明.txt)。个人设置、历史备份和编译产物只保留在本地。
+更多交互方式见[操作说明](使用说明.txt)。自行编译可参考下方的编译与检查步骤。
 
 - 可通过 export-video.ps1 在本地生成完整动作预览，视频由程序实际渲染器输出。
 - [原有动作](preview/moves.png) 和 [原有 16 种表情](preview/faces.png) 可检查动作关键姿势和五官。
